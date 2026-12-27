@@ -18,10 +18,10 @@ Use a private Mac or Linux account with Node.js 20 or later, npm and npx. Run on
 
 | App | Command |
 | --- | --- |
-| Codex CLI | `npx @stob/cli@1.14.0 install --codex` |
-| Claude Desktop on Mac | `npx @stob/cli@1.14.0 install` |
-| Claude Code | `npx @stob/cli@1.14.0 install --code` |
-| OpenClaw | `npx @stob/cli@1.14.0 install --openclaw` |
+| Codex CLI | `npx @stob/cli@1.14.1 install --codex` |
+| Claude Desktop on Mac | `npx @stob/cli@1.14.1 install` |
+| Claude Code | `npx @stob/cli@1.14.1 install --code` |
+| OpenClaw | `npx @stob/cli@1.14.1 install --openclaw` |
 
 Use one operating system account and private assistant environment per business. For Claude Desktop, open the app once and fully quit before installation. For OpenClaw, install as the user running a private Gateway dedicated to this business. Other agents on the same Gateway may have access to its tools.
 

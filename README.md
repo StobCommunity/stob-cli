@@ -18,10 +18,10 @@ Use a private Mac or Linux account with Node.js 20 or later, npm and npx. Run on
 
 | App | Command |
 | --- | --- |
-| Codex CLI | `npx @stob/cli@1.14.0 install --codex` |
-| Claude Desktop on Mac | `npx @stob/cli@1.14.0 install` |
-| Claude Code | `npx @stob/cli@1.14.0 install --code` |
-| OpenClaw | `npx @stob/cli@1.14.0 install --openclaw` |
+| Codex CLI | `npx @stob/cli@1.14.1 install --codex` |
+| Claude Desktop on Mac | `npx @stob/cli@1.14.1 install` |
+| Claude Code | `npx @stob/cli@1.14.1 install --code` |
+| OpenClaw | `npx @stob/cli@1.14.1 install --openclaw` |
 
 Use one operating system account and private assistant environment per business. For Claude Desktop, open the app once and fully quit before installation. For OpenClaw, install as the user running a private Gateway dedicated to this business. Other agents on the same Gateway may have access to its tools.
 
@@ -86,10 +86,10 @@ Finish any pending actions before updating. Use the same operating system accoun
 
 ## Check the npm package
 
-For a terminal installation, use the official [@stob/cli 1.14.0 release on npm](https://www.npmjs.com/package/@stob/cli/v/1.14.0). To check the published version and integrity value, run this command.
+For a terminal installation, use the official [@stob/cli 1.14.1 release on npm](https://www.npmjs.com/package/@stob/cli/v/1.14.1). To check the published version and integrity value, run this command.
 
 ```sh
-npm view @stob/cli@1.14.0 version dist.integrity
+npm view @stob/cli@1.14.1 version dist.integrity
 ```
 
-Confirm the version is `1.14.0`, then follow the [installation steps](#install) for your app.
+Confirm the version is `1.14.1`, then follow the [installation steps](#install) for your app.
